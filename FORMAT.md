@@ -5,7 +5,9 @@ manifests in `plugins/` and published on branch `list`:
 
     https://raw.githubusercontent.com/DeckyReloaded/plugin-list/list/plugins.json
 
-The format is open: any loader or tool may read it, and anyone may host a list in the same format.
+The format is open: any loader or tool may read it, and anyone may host a list in the same format. A plugin can name such a list for its
+own updates, in `plugin.json`: `"decky_reloaded": {"updates": "https://example.org/plugins.json"}`. Only the entry with the plugin's
+name counts then.
 
 ## Top level
 

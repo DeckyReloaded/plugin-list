@@ -16,6 +16,9 @@ plugin carries an informative `ai` field (`yes`, `no` or `partly`) that never af
 - [FORMAT.md](FORMAT.md): the open format of `plugins.json` and of the manifests.
 - [CONTRIBUTING.md](CONTRIBUTING.md): how to add a plugin (one small JSON file per plugin).
 
+The same workflow publishes `blocked.json`, the list of harmful plugins DeckyReloaded refuses to install. A plugin that is only
+broken, or that someone does not like, does not belong there.
+
 ## License
 
 MIT, for the code and the list data. See [LICENSE](LICENSE). Each plugin keeps its own license,

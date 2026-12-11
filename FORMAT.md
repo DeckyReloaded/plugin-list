@@ -108,3 +108,41 @@ characters) gives the `id`.
 | `tags` | no | Replaces `publish.tags` from `plugin.json` when not empty. |
 | `description` | no | Replaces `publish.description`. |
 | `image_url` | no | Replaces `publish.image`. |
+
+# blocked.json format, version 1
+
+`blocked.json` names harmful plugins. DeckyReloaded refuses to install them and turns installed ones off once. It is built
+from `blocked/` and published next to `plugins.json`:
+
+    https://raw.githubusercontent.com/DeckyReloaded/plugin-list/list/blocked.json
+
+```json
+{
+  "format": "decky-reloaded-blocked",
+  "version": 1,
+  "blocked": [
+    {
+      "repo": "owner/name",
+      "reason": { "en": "Steals Steam logins.", "pl": "Wykrada logowanie do Steama." },
+      "date": "2026-12-11"
+    }
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `repo` | GitHub repository the plugin is installed from, `owner/name`. |
+| `sha256` | SHA-256 of one ZIP, lowercase hex. |
+| `name`, `author` | As in the plugin's `plugin.json`. |
+| `reason` | Why, by language. `en` is required. |
+| `date` | When it was added, `YYYY-MM-DD`. |
+
+- An entry needs `repo`, `sha256`, or `name` together with `author`. All of these that are given must match; upper and lower case
+  are the same. A name alone is not enough: it would also hit other people's plugins.
+- A plugin from another place than GitHub is not found by `repo`: add a second entry with its `name` and `author`.
+- A reader must ignore an entry with a field it does not know: the field may narrow the entry.
+- When the file cannot be read, the last good copy counts.
+
+Each entry is one file, `blocked/<name>.json`. The file name does not matter. A mistake in one stops the build, and the lists
+published before stay.

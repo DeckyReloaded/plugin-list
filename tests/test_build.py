@@ -196,5 +196,35 @@ class BuildTest(unittest.TestCase):
         self.assertIsNone(build.elf_arch(b"MZ" + bytes(30)))
 
 
+class BlockedTest(unittest.TestCase):
+    GOOD = {"repo": "bad/plugin", "reason": {"en": "Steals logins."}, "date": "2026-12-11"}
+
+    def build(self, *entries):
+        with tempfile.TemporaryDirectory() as tmp:
+            for i, entry in enumerate(entries):
+                (Path(tmp) / f"{i}.json").write_text(json.dumps(entry), encoding="utf-8")
+            return build.build_blocked(tmp)
+
+    def test_entries_are_copied(self):
+        by_name = {"name": "Bad", "author": "Eve", "reason": {"en": "x", "pl": "y"}, "date": "2026-12-11"}
+        doc = self.build(self.GOOD, by_name)
+        self.assertEqual(doc, {"format": "decky-reloaded-blocked", "version": 1, "blocked": [self.GOOD, by_name]})
+
+    def test_no_entries_is_a_list_too(self):
+        self.assertEqual(build.build_blocked("no such folder")["blocked"], [])
+
+    def test_a_mistake_stops_the_build(self):
+        for change in (
+            {"repo": "no-slash"}, {"repo": None}, {"sha256": "AB"}, {"versions": ["1.0"]}, {"reason": {"pl": "x"}},
+            {"reason": "x"}, {"date": "yesterday"}, {"date": None},
+        ):
+            with self.subTest(change), self.assertRaises(SystemExit):
+                self.build({**self.GOOD, **change})
+        without = {k: v for k, v in self.GOOD.items() if k != "repo"}
+        for given in ({}, {"name": "A"}, {"author": "B"}):
+            with self.subTest(given), self.assertRaises(SystemExit):
+                self.build({**without, **given})
+
+
 if __name__ == "__main__":
     unittest.main()

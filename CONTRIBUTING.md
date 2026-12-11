@@ -31,6 +31,9 @@ A manifest is merged when:
 - the `asset` regex matches only the plugin ZIP, not checksum files or other assets;
 - the plugin does nothing hidden or harmful that its description does not state.
 
+A plugin found to be harmful (it steals data, damages the system on purpose or hides what it does) is added to `blocked/`, see
+[FORMAT.md](FORMAT.md#blockedjson-format-version-1). The owner of this repository decides. Please report one in an issue.
+
 There are no rules about the `ai` value: plugins made with or without AI are treated the same.
 
 ## Development

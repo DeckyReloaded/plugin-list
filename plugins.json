@@ -1,0 +1,399 @@
+{
+  "format": "decky-reloaded-list",
+  "generated": "2026-12-12T04:17:18Z",
+  "plugins": [
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [],
+      "author": "Rayek",
+      "description": "TDP, fan curves, vibration, lighting, extra buttons, Magic Modules, charging bypass, speaker tuning and OLED/HDR support for AYANEO 3.",
+      "id": 85862392695503,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/Ayaneo3Companion/main/Ayaneo3Companion.png",
+      "license": "BSD-3-Clause",
+      "name": "AYANEO 3 Companion",
+      "repo": "Rayekkk/Ayaneo3Companion",
+      "root": true,
+      "tags": [
+        "audio",
+        "battery",
+        "controller",
+        "cpu",
+        "hardware",
+        "power",
+        "remap",
+        "rgb",
+        "root",
+        "speakers"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.5.0/Ayaneo3Companion-1.5.0.zip",
+          "created": "2026-12-08T21:19:27Z",
+          "hash": "7e9ae861b020329a6a883f2e866c0d897b7c5075d6716f2d89f5fab3c25c82a9",
+          "name": "1.5.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.4.0/Ayaneo3Companion-1.4.0.zip",
+          "created": "2026-11-15T18:10:54Z",
+          "hash": "447ad52ea103008395c8c6d9b63e85dde4aa4e5e0139d79916db76a7427d5ddf",
+          "name": "1.4.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.3.0/Ayaneo3Companion-1.3.0.zip",
+          "created": "2026-10-24T12:24:55Z",
+          "hash": "d52e25dc10c1220270d4b60eb70ce14326c88ad21170f8ddfa4331502b6a9644",
+          "name": "1.3.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.2.0/Ayaneo3Companion-1.2.0.zip",
+          "created": "2026-10-10T14:23:34Z",
+          "hash": "b1c9a5529b3f5a4dee88ca275d285bb6347092a5f7e90db07b87b24725b4f651",
+          "name": "1.2.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/Ayaneo3Companion/releases/download/1.1.0/Ayaneo3Companion-1.1.0.zip",
+          "created": "2026-09-06T00:25:44Z",
+          "hash": "92815351d662fad2168f9eb7f60d8e22e6d3b33addd4aee37ae2fdb47450f2bf",
+          "name": "1.1.0"
+        }
+      ]
+    },
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [],
+      "author": "Rayek",
+      "description": "Saturation control under gamescope for SDR and HDR, calibrated from the built-in panel's EDID.",
+      "id": 5053429912112,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/DeckyVibranceHDR/main/docs/store.jpg",
+      "license": "BSD-3-Clause",
+      "name": "Decky Vibrance HDR",
+      "repo": "Rayekkk/DeckyVibranceHDR",
+      "root": false,
+      "tags": [
+        "color",
+        "colour",
+        "display",
+        "oled",
+        "screen"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.4.0/DeckyVibranceHDR-1.4.0.zip",
+          "created": "2026-12-08T18:46:27Z",
+          "hash": "0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361",
+          "name": "1.4.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.3.0/DeckyVibranceHDR-1.3.0.zip",
+          "created": "2026-10-30T16:42:39Z",
+          "hash": "a8560711894c30d251392cbaa2fa80b3d09274a13fd9e775323b06f6fe34f631",
+          "name": "1.3.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.2.0/DeckyVibranceHDR-1.2.0.zip",
+          "created": "2026-10-21T16:43:46Z",
+          "hash": "e92c3b9580e9e0a604487570902dda588d803845152787d121a60bf8fe233dd5",
+          "name": "1.2.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.1.1/DeckyVibranceHDR-1.1.1.zip",
+          "created": "2026-10-10T23:32:41Z",
+          "hash": "bd3ccf13afa69d81e56e6d17ebf9e9e83f3b76daeae13c4c691757c343c3c5ea",
+          "name": "1.1.1"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyVibranceHDR/releases/download/1.1.0/DeckyVibranceHDR-1.1.0.zip",
+          "created": "2026-10-10T14:16:38Z",
+          "hash": "3b8576406a46906f9a0c3451abd80f9a7cd8cde09a438959e2a43404446ce509",
+          "name": "1.1.0"
+        }
+      ]
+    },
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [
+        "x86_64"
+      ],
+      "author": "Rayek",
+      "description": "Live 10-band equalizer: curve editor, bass, treble, stereo width, volume boost with a limiter, presets and per-game sound.",
+      "id": 27723964702103,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/DeckyEQ/main/DeckyEQ.png",
+      "license": "BSD-3-Clause",
+      "name": "DeckyEQ",
+      "repo": "Rayekkk/DeckyEQ",
+      "root": false,
+      "tags": [
+        "audio",
+        "headphones",
+        "pipewire",
+        "sound",
+        "speakers"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.2.0/DeckyEQ-1.2.0.zip",
+          "created": "2026-12-08T20:23:26Z",
+          "hash": "b9c0a2afb47d97a216b49a42af7c0cdba00666050a9ec9957c663feda8a627b8",
+          "name": "1.2.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.1.1/DeckyEQ-1.1.1.zip",
+          "created": "2026-12-03T22:27:38Z",
+          "hash": "af0a42c91797b01512cd8e349ec2580546c8377301352100f9fc207231b31698",
+          "name": "1.1.1"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.1.0/DeckyEQ-1.1.0.zip",
+          "created": "2026-10-24T20:28:33Z",
+          "hash": "1365bd31a97d62371c38c244925bcf2af1fac66b1702b0c608c73055be11b604",
+          "name": "1.1.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyEQ/releases/download/1.0.0/DeckyEQ-1.0.0.zip",
+          "created": "2026-09-07T19:52:39Z",
+          "hash": "c52f87851328bd95915707c1cc931b75601db3d0588231a26f17d9898f02486c",
+          "name": "1.0.0"
+        }
+      ]
+    },
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [],
+      "author": "Rayek",
+      "description": "Lossless Scaling frame generation (lsfg-vk 2.0) per game from one menu: changes applied live, no launch options.",
+      "id": 105270735721073,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/DeckyLS/main/docs/logo.webp",
+      "license": "BSD-3-Clause",
+      "name": "DeckyLS",
+      "repo": "Rayekkk/DeckyLS",
+      "root": false,
+      "tags": [
+        "fps",
+        "frame-generation",
+        "framegen",
+        "graphics",
+        "performance"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyLS/releases/download/1.1.0/DeckyLS-1.1.0.zip",
+          "created": "2026-12-08T20:06:08Z",
+          "hash": "b7e11553f10220f736af3f982592f87fc25a536bef2f827954ade9f7df198f55",
+          "name": "1.1.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyLS/releases/download/1.0.1/DeckyLS-1.0.1.zip",
+          "created": "2026-10-31T20:26:47Z",
+          "hash": "b181c7bfcd0e3a231dca2225caaa0ccfe889558c535cdbfb0ac244b12300abf6",
+          "name": "1.0.1"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyLS/releases/download/1.0.0/DeckyLS-1.0.0.zip",
+          "created": "2026-10-30T19:48:37Z",
+          "hash": "d67152302784eaf8892612d7a55314a2c2b03c32d0253ea6c626ea327f43ee6c",
+          "name": "1.0.0"
+        }
+      ]
+    },
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [],
+      "author": "Rayek",
+      "description": "Per-game ReShade for Steam and non-Steam games under Proton, with AutoHDR, RenoDX HDR mods, shader packages and automatic updates.",
+      "id": 213401090589395,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/DeckyReshade/main/docs/logo.png",
+      "license": "BSD-3-Clause",
+      "name": "DeckyReshade",
+      "repo": "Rayekkk/DeckyReshade",
+      "root": false,
+      "tags": [
+        "effects",
+        "filters",
+        "graphics",
+        "post-processing"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyReshade/releases/download/1.1.0/DeckyReshade-1.1.0.zip",
+          "created": "2026-12-08T19:55:36Z",
+          "hash": "2e4fd9301a4cffbbc7225ff19c920982f8bfd3d9c01232d0f8acca5d999aa033",
+          "name": "1.1.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/DeckyReshade/releases/download/1.0.0/DeckyReshade-1.0.0.zip",
+          "created": "2026-11-03T18:08:05Z",
+          "hash": "139d2a2b7da114033644278aff4bb49f027b3b562d3bfed8355521ca29ebade5",
+          "name": "1.0.0"
+        }
+      ]
+    },
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [],
+      "author": "Rayek",
+      "description": "AMD's official FSR 4.1 in FSR 3.1+ games on RDNA 3.5 handhelds under Proton: one switch per game, clean rollback.",
+      "id": 247283126197430,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/FSR4Injector/main/FSR4Injector.png",
+      "license": "BSD-3-Clause",
+      "name": "FSR4 Injector",
+      "repo": "Rayekkk/FSR4Injector",
+      "root": false,
+      "tags": [
+        "fidelityfx",
+        "fsr4",
+        "graphics",
+        "performance",
+        "upscaling"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.4.0/FSR4Injector-1.4.0.zip",
+          "created": "2026-12-08T19:25:24Z",
+          "hash": "fba055eecbd68183e409f519c3f36baa8d25969df246214582c8629aed597e3e",
+          "name": "1.4.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.3.0/FSR4Injector-1.3.0.zip",
+          "created": "2026-12-04T09:57:08Z",
+          "hash": "5cb6e191de3b62ef0bc9e4d85a8f6123d0f7d0ad8cc41f056256d625a8c19240",
+          "name": "1.3.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.2.1/FSR4Injector-1.2.1.zip",
+          "created": "2026-11-05T22:30:32Z",
+          "hash": "e423b1bc0c910ece6c72762f25ebe18a57a9d09a39efaf78e1b68acc2734e751",
+          "name": "1.2.1"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.2.0/FSR4Injector-1.2.0.zip",
+          "created": "2026-11-03T13:59:35Z",
+          "hash": "4b5fa3d000ef7d472b7447f5116bb611faa934a7fdf6c2cafb15070c41afbaa8",
+          "name": "1.2.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/FSR4Injector/releases/download/1.1.0/FSR4Injector-1.1.0.zip",
+          "created": "2026-10-30T16:23:07Z",
+          "hash": "e66c03620b91d7a56968a090219a28b8a3fd63796470ef774159f9097149c2a7",
+          "name": "1.1.0"
+        }
+      ]
+    },
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [
+        "x86_64"
+      ],
+      "author": "Rayek",
+      "description": "TDP, fan curves, vibration, lighting, button mapping, gyro, controller firmware, battery and HDR fixes for Legion Go 2, plus a Desktop Mode app. Beta on Legion Go and Go S.",
+      "id": 206055290696734,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/LegionGo2Companion/main/docs/logo.png",
+      "license": "BSD-3-Clause",
+      "name": "Legion Go 2 Companion",
+      "repo": "Rayekkk/LegionGo2Companion",
+      "root": true,
+      "tags": [
+        "cpu",
+        "haptics",
+        "hardware",
+        "lenovo",
+        "power",
+        "remap",
+        "rgb",
+        "root",
+        "touchpad",
+        "wifi"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.5.0/LegionGo2Companion-2.5.0.zip",
+          "created": "2026-12-08T21:25:05Z",
+          "hash": "e8c1790e70fdcd972abb924ef9c7e2e68198d9793fcebcf0bb281f6196f12797",
+          "name": "2.5.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.2/LegionGo2Companion-2.4.2.zip",
+          "created": "2026-11-12T08:31:23Z",
+          "hash": "5d88731f0a7eb857e7676a4594a9995d69c5d02904d6b67ce2805775e03dafc5",
+          "name": "2.4.2"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.1/LegionGo2Companion-2.4.1.zip",
+          "created": "2026-11-03T18:38:24Z",
+          "hash": "3cbed2ec9481a037ed86d97b609cabe479ae47e71cfe07bdda4f1bc7a310a269",
+          "name": "2.4.1"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.4.0/LegionGo2Companion-2.4.0.zip",
+          "created": "2026-10-26T15:11:12Z",
+          "hash": "b6687593a815db1f28e5611f604a89099b84c0f045d6028b1e9f69ed805f3215",
+          "name": "2.4.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/LegionGo2Companion/releases/download/2.3.0/LegionGo2Companion-2.3.0.zip",
+          "created": "2026-10-22T14:16:25Z",
+          "hash": "08cf606d7ced0bd9f51ec67cfd28b716d282325d1d7ab0efd4c58df9274e2d4c",
+          "name": "2.3.0"
+        }
+      ]
+    },
+    {
+      "ai": "yes",
+      "api_version": 1,
+      "arch": [],
+      "author": "Rayek",
+      "description": "Spotify playback, library, search and playlists in Decky, with a game/music volume balance. Needs Spotify Premium and your own free Spotify developer app.",
+      "id": 145917442031078,
+      "image_url": "https://raw.githubusercontent.com/Rayekkk/SpotiDeck/main/SpotiDeck.png",
+      "license": "BSD-3-Clause",
+      "name": "SpotiDeck",
+      "repo": "Rayekkk/SpotiDeck",
+      "root": false,
+      "tags": [
+        "audio",
+        "music",
+        "player",
+        "podcasts"
+      ],
+      "versions": [
+        {
+          "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/2.1.0/SpotiDeck-2.1.0.zip",
+          "created": "2026-12-08T20:47:24Z",
+          "hash": "17aef029f7d0518707dfd6cfb25deb92b93302db187b84027c5f025c841f7cfa",
+          "name": "2.1.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/2.0.0/SpotiDeck-2.0.0.zip",
+          "created": "2026-12-03T22:52:34Z",
+          "hash": "f74e7b863545bc4b432da77e0e04649949c8818a451f0ef980f009a77e933404",
+          "name": "2.0.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/1.1.1/SpotiDeck-1.1.1.zip",
+          "created": "2026-09-15T17:29:39Z",
+          "hash": "0ececbeb51a51e9839a131248a592db35ad426ebb3c14a95722de348fe3f467f",
+          "name": "1.1.1"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/1.1.0/SpotiDeck-1.1.0.zip",
+          "created": "2026-09-07T17:14:52Z",
+          "hash": "08b53199dfa295542866151aea3acc68e9a3141654d7001221e71efd56611c56",
+          "name": "1.1.0"
+        },
+        {
+          "artifact": "https://github.com/Rayekkk/SpotiDeck/releases/download/1.0.0/SpotiDeck-1.0.0.zip",
+          "created": "2026-09-06T21:21:23Z",
+          "hash": "1ff8241b272da3f0a0f2bb8d39a5c78e5a925a5da811e6f536aeac3de440fc90",
+          "name": "1.0.0"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
